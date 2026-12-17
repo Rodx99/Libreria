@@ -3259,3 +3259,30 @@ input.num-product::-webkit-inner-spin-button {
   }
 
 }
+/* ---------- Portada en el celular (2026-12) ----------
+   Las fotos de la portada son anchas y la persona está a la derecha: en un celular,
+   "cover" recortaba el centro y solo se veía el fondo gris. En pantallas chicas la foto
+   se achica, se apoya abajo a la derecha y el resto se rellena con su mismo color de fondo;
+   el texto sube para no taparla. */
+@media (max-width: 575px) {
+  .wrap-slick1 .item-slick1 {
+    height: 82vh !important;
+    min-height: 560px;
+    background-size: auto 56%;
+    background-position: right bottom;
+    background-color: #eae9e5;
+  }
+
+  .wrap-slick1 .item-slick1[style*="slide-02"] {
+    background-color: #e7e6e1;
+  }
+
+  .wrap-slick1 .item-slick1[style*="slide-03"] {
+    background-color: #d5dadd;
+  }
+
+  .wrap-slick1 .item-slick1 .respon5 {
+    justify-content: flex-start;
+    padding-top: 40px;
+  }
+}
