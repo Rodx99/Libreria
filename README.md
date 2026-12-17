@@ -1,8 +1,8 @@
 # Librería · catálogo web
 
-Frontend de una tienda en línea para una librería: catálogo con filtros, ficha de producto y carrito de compras. Funciona entero en el navegador, sin servidor detrás. Lo hice en 2024.
+Catálogo en línea para la Librería Plenitud Cristo: catálogo con filtros, ficha de producto y carrito de compras. Funciona entero en el navegador, sin servidor detrás. Fue un proyecto de la universidad en 2024, en equipo y para un cliente real: adaptamos una plantilla y yo me encargué del frontend. En 2026 lo optimicé: la portada pasó de 20,9 MB a 3,5 MB.
 
-**In English:** front end of an online bookstore, built in 2024: product catalog with filters, product page and shopping cart. It runs entirely in the browser, with no back end.
+**In English:** online catalog for the Librería Plenitud Cristo bookstore: product catalog with filters, product page and shopping cart, running entirely in the browser. A 2024 university team project for a real client: we adapted a template and I built the front end. In 2026 I optimized it: the home page went from 20.9 MB to 3.5 MB.
 
 **En vivo:** <https://rodx99.github.io/Libreria/>
 
