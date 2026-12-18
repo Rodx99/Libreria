@@ -131,47 +131,7 @@
     });
 
 
-    /*==================================================================
-    [ Isotope ]*/
-    var $topeContainer = $('.isotope-grid');
-
-    var initIsotope = function () {
-        if ($topeContainer.length > 0) {
-            $topeContainer.isotope({
-                itemSelector: '.isotope-item',
-                layoutMode: 'fitRows',
-                percentPosition: true,
-                animationEngine : 'best-available',
-                masonry: {
-                    columnWidth: '.isotope-item'
-                }
-            });
-        }
-    };
-
-    // Initialize on DOM ready
-    initIsotope();
-
-    // Re-layout on window load (after images load)
-    $(window).on('load', function () {
-        initIsotope();
-    });
-
-    // filter items on button click
-    $('.filter-tope-group').on('click', 'button', function (e) {
-        e.preventDefault();
-        var filterValue = $(this).attr('data-filter');
-        
-        if ($topeContainer.data('isotope')) {
-            $topeContainer.isotope({ filter: filterValue });
-        } else {
-            initIsotope();
-            $topeContainer.isotope({ filter: filterValue });
-        }
-
-        $('.filter-tope-group button').removeClass('how-active1');
-        $(this).addClass('how-active1');
-    });
+    /* La grilla de libros (Isotope), sus filtros y la vista rápida están en js/catalogo.js. */
 
     /*==================================================================
     [ Filter / Search product ]*/

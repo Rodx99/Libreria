@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-	<title>Home</title>
+	<title>Libros | Librería Plenitud de Cristo</title>
 	<!-- Libs/styles -->
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">	
@@ -22,7 +22,7 @@
 	<link rel="stylesheet" type="text/css" href="css/main.css">
 </head>
 
-<body class="animsition"></body>
+<body class="animsition">
 	
 	<!-- Header -->
 	<header class="header-v4">
@@ -33,7 +33,7 @@
 					
 					<!-- Logo pc -->		
 					<a href="#" class="logo">
-						<img src="images/icons/logo-01.png" alt="IMG-LOGO">
+						<img src="images/icons/logo-01.png" alt="Librería Plenitud de Cristo">
 					</a>
 
 					<!-- Menu pc -->
@@ -86,7 +86,7 @@
 		<div class="wrap-header-mobile">
 			<!-- Logo Mob -->		
 			<div class="logo-mobile">
-				<a href="index.html"><img src="images/icons/logo-01.png" alt="IMG-LOGO"></a>
+				<a href="index.html"><img src="images/icons/logo-01.png" alt="Librería Plenitud de Cristo"></a>
 			</div>
 
 			<!-- Icon header -->
@@ -109,7 +109,6 @@
 
 		<!-- Menu Mob -->
 		<div class="menu-mobile">
-			</ul>
 			<ul class="main-menu-m">
 				<li>
 					<a href="index.html">Inicio</a>
@@ -213,7 +212,7 @@
 
 					<li class="p-b-13">
 						<a href="#" class="stext-102 cl2 hov-cl1 trans-04">
-							Seguimineto
+							Seguimiento
 						</a>
 					</li>
 
@@ -323,7 +322,7 @@
 
 						<div class="header-cart-item-txt p-t-8">
 							<a href="#" class="header-cart-item-name m-b-18 hov-cl1 trans-04">
-								Holy Bible
+								Santa Biblia
 							</a>
 
 							<span class="header-cart-item-info">
@@ -339,7 +338,7 @@
 
 						<div class="header-cart-item-txt p-t-8">
 							<a href="#" class="header-cart-item-name m-b-18 hov-cl1 trans-04">
-								Piense - Jhon Piper
+								Piense, de John Piper
 							</a>
 
 							<span class="header-cart-item-info">
@@ -380,26 +379,29 @@
 
 			<div class="flex-w flex-sb-m p-b-52">
 				<div class="flex-w flex-l-m filter-tope-group m-tb-10">
-					<button class="stext-106 cl6 hov1 bor3 trans-04 m-r-32 m-tb-5 how-active1" data-filter="*">
+					<button type="button" class="stext-106 cl6 hov1 bor3 trans-04 m-r-32 m-tb-5 how-active1" data-filter="*">
 						Todos
 					</button>
 
-					<button class="stext-106 cl6 hov1 bor3 trans-04 m-r-32 m-tb-5" data-filter=".women">
+					<button type="button" class="stext-106 cl6 hov1 bor3 trans-04 m-r-32 m-tb-5" data-filter=".mujeres">
 						Mujeres
-				  </button>
-		
-				  <button class="stext-106 cl6 hov1 bor3 trans-04 m-r-32 m-tb-5" data-filter=".men">
-						Hombres
-				  </button>
-		
-				  <button class="stext-106 cl6 hov1 bor3 trans-04 m-r-32 m-tb-5" data-filter=".youth">
-						Jóvenes
-				  </button>
-		
-				  <button class="stext-106 cl6 hov1 bor3 trans-04 m-r-32 m-tb-5" data-filter=".kids">
-						Niños
-				  </button>
+					</button>
 
+					<button type="button" class="stext-106 cl6 hov1 bor3 trans-04 m-r-32 m-tb-5" data-filter=".hombres">
+						Hombres
+					</button>
+
+					<button type="button" class="stext-106 cl6 hov1 bor3 trans-04 m-r-32 m-tb-5" data-filter=".jovenes">
+						Jóvenes
+					</button>
+
+					<button type="button" class="stext-106 cl6 hov1 bor3 trans-04 m-r-32 m-tb-5" data-filter=".ninos">
+						Niños
+					</button>
+
+					<button type="button" class="stext-106 cl6 hov1 bor3 trans-04 m-r-32 m-tb-5" data-filter=".vida-cristiana">
+						Vida cristiana
+					</button>
 				</div>
 
 				<div class="flex-w flex-c-m m-tb-10">
@@ -422,7 +424,7 @@
 						<button class="size-113 flex-c-m fs-16 cl2 hov-cl1 trans-04">
 							<i class="zmdi zmdi-search"></i>
 						</button>
-						<input class="mtext-107 cl2 size-114 plh2 p-r-15" type="text" name="search-product" placeholder="Buscar">
+						<input class="mtext-107 cl2 size-114 plh2 p-r-15" type="text" name="search-product" placeholder="Buscar por título o autor" aria-label="Buscar libros">
 					</div>	
 				</div>
 
@@ -431,43 +433,31 @@
 					<div class="wrap-filter flex-w bg6 w-full p-lr-40 p-t-27 p-lr-15-sm">
 						<div class="filter-col1 p-r-15 p-b-27">
 							<div class="mtext-102 cl2 p-b-15">
-								Ordenar Por 
+								Ordenar por
 							</div>
 
 							<ul>
 								<li class="p-b-6">
-									<a href="#" class="filter-link stext-106 trans-04">
+									<a href="#" class="filter-link stext-106 trans-04 filter-link-active" data-orden="original-order">
 										Defecto
 									</a>
 								</li>
 
 								<li class="p-b-6">
-									<a href="#" class="filter-link stext-106 trans-04">
-										Más Populares 
+									<a href="#" class="filter-link stext-106 trans-04" data-orden="nombre">
+										Nombre (A-Z)
 									</a>
 								</li>
 
 								<li class="p-b-6">
-									<a href="#" class="filter-link stext-106 trans-04">
-										Mejor Puntuados
+									<a href="#" class="filter-link stext-106 trans-04" data-orden="precio-asc">
+										Precio: más bajo
 									</a>
 								</li>
 
 								<li class="p-b-6">
-									<a href="#" class="filter-link stext-106 trans-04 filter-link-active">
-										Nuevos
-									</a>
-								</li>
-
-								<li class="p-b-6">
-									<a href="#" class="filter-link stext-106 trans-04">
-										Precio: Más bajo 
-									</a>
-								</li>
-
-								<li class="p-b-6">
-									<a href="#" class="filter-link stext-106 trans-04">
-										Precio: Más alto
+									<a href="#" class="filter-link stext-106 trans-04" data-orden="precio-desc">
+										Precio: más alto
 									</a>
 								</li>
 							</ul>
@@ -480,148 +470,39 @@
 
 							<ul>
 								<li class="p-b-6">
-									<a href="#" class="filter-link stext-106 trans-04 filter-link-active">
+									<a href="#" class="filter-link stext-106 trans-04 filter-link-active" data-precio="todos">
 										Todos
 									</a>
 								</li>
 
 								<li class="p-b-6">
-									<a href="#" class="filter-link stext-106 trans-04">
-										$0.00 - $5.00
+									<a href="#" class="filter-link stext-106 trans-04" data-precio="0-10">
+										Hasta $10
 									</a>
 								</li>
 
 								<li class="p-b-6">
-									<a href="#" class="filter-link stext-106 trans-04">
-										$5.00 - $10.00
+									<a href="#" class="filter-link stext-106 trans-04" data-precio="10-20">
+										$10 a $20
 									</a>
 								</li>
 
 								<li class="p-b-6">
-									<a href="#" class="filter-link stext-106 trans-04">
-										$10.00 - $50.00
-									</a>
-								</li>
-
-								<li class="p-b-6">
-									<a href="#" class="filter-link stext-106 trans-04">
-										$50.00 - $100.00
-									</a>
-								</li>
-
-								<li class="p-b-6">
-									<a href="#" class="filter-link stext-106 trans-04">
-										$100.00+
+									<a href="#" class="filter-link stext-106 trans-04" data-precio="20-">
+										Más de $20
 									</a>
 								</li>
 							</ul>
-						</div>
-
-						<div class="filter-col3 p-r-15 p-b-27">
-							<div class="mtext-102 cl2 p-b-15">
-								Color
-							</div>
-
-							<ul>
-								<li class="p-b-6">
-									<span class="fs-15 lh-12 m-r-6" style="color: #222;">
-										<i class="zmdi zmdi-circle"></i>
-									</span>
-
-									<a href="#" class="filter-link stext-106 trans-04">
-										Negro
-									</a>
-								</li>
-
-								<li class="p-b-6">
-									<span class="fs-15 lh-12 m-r-6" style="color: #4272d7;">
-										<i class="zmdi zmdi-circle"></i>
-									</span>
-
-									<a href="#" class="filter-link stext-106 trans-04 filter-link-active">
-										Azul
-									</a>
-								</li>
-
-								<li class="p-b-6">
-									<span class="fs-15 lh-12 m-r-6" style="color: #b3b3b3;">
-										<i class="zmdi zmdi-circle"></i>
-									</span>
-
-									<a href="#" class="filter-link stext-106 trans-04">
-										Gris
-									</a>
-								</li>
-
-								<li class="p-b-6">
-									<span class="fs-15 lh-12 m-r-6" style="color: #00ad5f;">
-										<i class="zmdi zmdi-circle"></i>
-									</span>
-
-									<a href="#" class="filter-link stext-106 trans-04">
-										Verde
-									</a>
-								</li>
-
-								<li class="p-b-6">
-									<span class="fs-15 lh-12 m-r-6" style="color: #fa4251;">
-										<i class="zmdi zmdi-circle"></i>
-									</span>
-
-									<a href="#" class="filter-link stext-106 trans-04">
-										Rojo
-									</a>
-								</li>
-
-								<li class="p-b-6">
-									<span class="fs-15 lh-12 m-r-6" style="color: #aaa;">
-										<i class="zmdi zmdi-circle-o"></i>
-									</span>
-
-									<a href="#" class="filter-link stext-106 trans-04">
-										Blanco
-									</a>
-								</li>
-							</ul>
-						</div>
-
-						<div class="filter-col4 p-b-27">
-							<div class="mtext-102 cl2 p-b-15">
-								Géneros
-							</div>
-
-							<div class="flex-w p-t-4 m-r--5">
-								<a href="#" class="flex-c-m stext-107 cl6 size-301 bor7 p-lr-15 hov-tag1 trans-04 m-r-5 m-b-5">
-									Novela histórica
-								</a>
-
-								<a href="#" class="flex-c-m stext-107 cl6 size-301 bor7 p-lr-15 hov-tag1 trans-04 m-r-5 m-b-5">
-									Fantasía
-								</a>
-
-								<a href="#" class="flex-c-m stext-107 cl6 size-301 bor7 p-lr-15 hov-tag1 trans-04 m-r-5 m-b-5">
-									Aventuras
-								</a>
-
-								<a href="#" class="flex-c-m stext-107 cl6 size-301 bor7 p-lr-15 hov-tag1 trans-04 m-r-5 m-b-5">
-									Juvenil
-								</a>
-
-								<a href="#" class="flex-c-m stext-107 cl6 size-301 bor7 p-lr-15 hov-tag1 trans-04 m-r-5 m-b-5">
-									Infantil
-								</a>
-							</div>
 						</div>
 					</div>
 				</div>
 			</div>
 
 			<div class="row isotope-grid">
-				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item women">
-					<!-- Block -->
+				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item mujeres" data-autor="Paty Namnún y Charbela El Hage" data-descripcion="Sabiduría diaria para la vida de la mujer.">
 					<div class="block2">
 						<div class="block2-pic hov-img0">
-							<img src="images/product-01.jpg" alt="IMG-PRODUCT">
+							<img src="images/product-01.jpg" alt="Portada de De la Biblia a la vida">
 
 							<a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
 								Ver
@@ -640,20 +521,19 @@
 							</div>
 
 							<div class="block2-txt-child2 flex-r p-t-3">
-								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2">
-									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="ICON">
-									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="ICON">
+								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2" aria-label="Agregar a favoritos">
+									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="">
+									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="">
 								</a>
 							</div>
 						</div>
 					</div>
 				</div>
 
-				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item women">
-					<!-- Block -->
+				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item mujeres" data-autor="Lydia Brownback" data-descripcion="Enseñanzas del libro de Proverbios para la vida diaria.">
 					<div class="block2">
 						<div class="block2-pic hov-img0">
-							<img src="images/product-02.jpg" alt="IMG-PRODUCT">
+							<img src="images/product-02.jpg" alt="Portada de Mujeres sabias">
 
 							<a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
 								Ver
@@ -663,7 +543,7 @@
 						<div class="block2-txt flex-w flex-t p-t-14">
 							<div class="block2-txt-child1 flex-col-l ">
 								<a href="#" class="stext-104 cl4 hov-cl1 trans-04 js-name-b2 js-show-modal1 p-b-6">
-									Mujeres Sabias 
+									Mujeres sabias
 								</a>
 
 								<span class="stext-105 cl3">
@@ -672,20 +552,19 @@
 							</div>
 
 							<div class="block2-txt-child2 flex-r p-t-3">
-								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2">
-									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="ICON">
-									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="ICON">
+								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2" aria-label="Agregar a favoritos">
+									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="">
+									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="">
 								</a>
 							</div>
 						</div>
 					</div>
 				</div>
 
-				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item men">
-					<!-- Block -->
+				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item hombres" data-autor="Daniel Puerto y Josué Pineda Dale (editores)" data-descripcion="La brújula espiritual de todo hombre.">
 					<div class="block2">
 						<div class="block2-pic hov-img0">
-							<img src="images/product-03.jpg" alt="IMG-PRODUCT">
+							<img src="images/product-03.jpg" alt="Portada de La sabiduría">
 
 							<a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
 								Ver
@@ -695,7 +574,7 @@
 						<div class="block2-txt flex-w flex-t p-t-14">
 							<div class="block2-txt-child1 flex-col-l ">
 								<a href="#" class="stext-104 cl4 hov-cl1 trans-04 js-name-b2 js-show-modal1 p-b-6">
-									La sabiduria
+									La sabiduría
 								</a>
 
 								<span class="stext-105 cl3">
@@ -704,20 +583,19 @@
 							</div>
 
 							<div class="block2-txt-child2 flex-r p-t-3">
-								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2">
-									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="ICON">
-									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="ICON">
+								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2" aria-label="Agregar a favoritos">
+									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="">
+									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="">
 								</a>
 							</div>
 						</div>
 					</div>
 				</div>
 
-				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item women">
-					<!-- Block -->
+				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item mujeres jovenes" data-autor="Lala Herrera" data-descripcion="Diario para esposas jóvenes: transforma tu relación de pareja sin morir en el intento.">
 					<div class="block2">
 						<div class="block2-pic hov-img0">
-							<img src="images/product-04.jpg" alt="IMG-PRODUCT">
+							<img src="images/product-04.jpg" alt="Portada de Esposas jóvenes">
 
 							<a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
 								Ver
@@ -727,7 +605,7 @@
 						<div class="block2-txt flex-w flex-t p-t-14">
 							<div class="block2-txt-child1 flex-col-l ">
 								<a href="#" class="stext-104 cl4 hov-cl1 trans-04 js-name-b2 js-show-modal1 p-b-6">
-									Esposas Jovenes 
+									Esposas jóvenes
 								</a>
 
 								<span class="stext-105 cl3">
@@ -736,20 +614,19 @@
 							</div>
 
 							<div class="block2-txt-child2 flex-r p-t-3">
-								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2">
-									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="ICON">
-									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="ICON">
+								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2" aria-label="Agregar a favoritos">
+									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="">
+									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="">
 								</a>
 							</div>
 						</div>
 					</div>
 				</div>
 
-				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item women">
-					<!-- Block -->
+				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item vida-cristiana" data-autor="Lisa Bevere" data-descripcion="Mantén tu pasión sin perder la calma.">
 					<div class="block2">
 						<div class="block2-pic hov-img0">
-							<img src="images/product-05.jpg" alt="IMG-PRODUCT">
+							<img src="images/product-05.jpg" alt="Portada de Enójate, ¡pero no explotes!">
 
 							<a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
 								Ver
@@ -759,7 +636,7 @@
 						<div class="block2-txt flex-w flex-t p-t-14">
 							<div class="block2-txt-child1 flex-col-l ">
 								<a href="#" class="stext-104 cl4 hov-cl1 trans-04 js-name-b2 js-show-modal1 p-b-6">
-									Enojate pero no explotes 
+									Enójate, ¡pero no explotes!
 								</a>
 
 								<span class="stext-105 cl3">
@@ -768,20 +645,19 @@
 							</div>
 
 							<div class="block2-txt-child2 flex-r p-t-3">
-								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2">
-									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="ICON">
-									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="ICON">
+								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2" aria-label="Agregar a favoritos">
+									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="">
+									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="">
 								</a>
 							</div>
 						</div>
 					</div>
 				</div>
-				
-				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item women">
-					<!-- Block -->
+
+				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item mujeres" data-autor="Scarlet Hiltibidal" data-descripcion="Estudio bíblico para mujeres: conquista tus angustias y temores con la Palabra de Dios.">
 					<div class="block2">
 						<div class="block2-pic hov-img0">
-							<img src="images/product-07.jpg" alt="IMG-PRODUCT">
+							<img src="images/product-07.jpg" alt="Portada de Ansiedad">
 
 							<a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
 								Ver
@@ -800,20 +676,19 @@
 							</div>
 
 							<div class="block2-txt-child2 flex-r p-t-3">
-								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2">
-									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="ICON">
-									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="ICON">
+								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2" aria-label="Agregar a favoritos">
+									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="">
+									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="">
 								</a>
 							</div>
 						</div>
 					</div>
 				</div>
 
-				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item women">
-					<!-- Block -->
+				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item vida-cristiana" data-autor="" data-descripcion="365 devocionales para animar tu alma.">
 					<div class="block2">
 						<div class="block2-pic hov-img0">
-							<img src="images/product-08.jpg" alt="IMG-PRODUCT">
+							<img src="images/product-08.jpg" alt="Portada de Un año de esperanza">
 
 							<a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
 								Ver
@@ -832,20 +707,19 @@
 							</div>
 
 							<div class="block2-txt-child2 flex-r p-t-3">
-								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2">
-									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="ICON">
-									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="ICON">
+								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2" aria-label="Agregar a favoritos">
+									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="">
+									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="">
 								</a>
 							</div>
 						</div>
 					</div>
 				</div>
 
-				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item women">
-					<!-- Block -->
+				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item mujeres" data-autor="Noël Piper" data-descripcion="Historias de mujeres fieles y del Dios en quien confiaron.">
 					<div class="block2">
 						<div class="block2-pic hov-img0">
-							<img src="images/product-10.jpg" alt="IMG-PRODUCT">
+							<img src="images/product-10.jpg" alt="Portada de Mujeres fieles y su Dios extraordinario">
 
 							<a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
 								Ver
@@ -855,7 +729,7 @@
 						<div class="block2-txt flex-w flex-t p-t-14">
 							<div class="block2-txt-child1 flex-col-l ">
 								<a href="#" class="stext-104 cl4 hov-cl1 trans-04 js-name-b2 js-show-modal1 p-b-6">
-									Mujeres fieles y su Dios extraordinario 
+									Mujeres fieles y su Dios extraordinario
 								</a>
 
 								<span class="stext-105 cl3">
@@ -864,20 +738,19 @@
 							</div>
 
 							<div class="block2-txt-child2 flex-r p-t-3">
-								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2">
-									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="ICON">
-									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="ICON">
+								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2" aria-label="Agregar a favoritos">
+									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="">
+									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="">
 								</a>
 							</div>
 						</div>
 					</div>
 				</div>
 
-				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item men">
-					<!-- Block -->
+				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item vida-cristiana" data-autor="Miguel Núñez" data-descripcion="Una perspectiva bíblica del mundo y de la vida.">
 					<div class="block2">
 						<div class="block2-pic hov-img0">
-							<img src="images/product-11.jpg" alt="IMG-PRODUCT">
+							<img src="images/product-11.jpg" alt="Portada de Renueva tu mente">
 
 							<a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
 								Ver
@@ -887,7 +760,7 @@
 						<div class="block2-txt flex-w flex-t p-t-14">
 							<div class="block2-txt-child1 flex-col-l ">
 								<a href="#" class="stext-104 cl4 hov-cl1 trans-04 js-name-b2 js-show-modal1 p-b-6">
-									Renueva tu mente 
+									Renueva tu mente
 								</a>
 
 								<span class="stext-105 cl3">
@@ -896,20 +769,19 @@
 							</div>
 
 							<div class="block2-txt-child2 flex-r p-t-3">
-								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2">
-									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="ICON">
-									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="ICON">
+								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2" aria-label="Agregar a favoritos">
+									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="">
+									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="">
 								</a>
 							</div>
 						</div>
 					</div>
 				</div>
 
-				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item men">
-					<!-- Block -->
+				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item hombres" data-autor="Mario Escobar" data-descripcion="Una novela.">
 					<div class="block2">
 						<div class="block2-pic hov-img0">
-							<img src="images/product-12.jpg" alt="IMG-PRODUCT">
+							<img src="images/product-12.jpg" alt="Portada de Un hombre libre">
 
 							<a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
 								Ver
@@ -928,20 +800,19 @@
 							</div>
 
 							<div class="block2-txt-child2 flex-r p-t-3">
-								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2">
-									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="ICON">
-									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="ICON">
+								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2" aria-label="Agregar a favoritos">
+									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="">
+									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="">
 								</a>
 							</div>
 						</div>
 					</div>
 				</div>
 
-				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item women">
-					<!-- Block -->
+				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item mujeres" data-autor="Jorge Enrique Díaz y Miryam Picott" data-descripcion="Reales, relevantes y radicales.">
 					<div class="block2">
 						<div class="block2-pic hov-img0">
-							<img src="images/product-13.jpg" alt="IMG-PRODUCT">
+							<img src="images/product-13.jpg" alt="Portada de Mujeres de la Biblia hablan hoy">
 
 							<a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
 								Ver
@@ -951,7 +822,7 @@
 						<div class="block2-txt flex-w flex-t p-t-14">
 							<div class="block2-txt-child1 flex-col-l ">
 								<a href="#" class="stext-104 cl4 hov-cl1 trans-04 js-name-b2 js-show-modal1 p-b-6">
-									Mujeres de la biblia hablan hoy
+									Mujeres de la Biblia hablan hoy
 								</a>
 
 								<span class="stext-105 cl3">
@@ -960,310 +831,269 @@
 							</div>
 
 							<div class="block2-txt-child2 flex-r p-t-3">
-								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2">
-									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="ICON">
-									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="ICON">
+								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2" aria-label="Agregar a favoritos">
+									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="">
+									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="">
 								</a>
 							</div>
 						</div>
 					</div>
 				</div>
 
-				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item youth">
-					<!-- Block -->
+				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item jovenes" data-autor="Marshall Segal" data-descripcion="La búsqueda del gozo en la soltería y el noviazgo.">
 					<div class="block2">
-						 <div class="block2-pic hov-img0">
-							  <img src="images/product-04.jpg" alt="IMG-PRODUCT">
-			  
-							  <a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
-									Ver
-							  </a>
-						 </div>
-			  
-						 <div class="block2-txt flex-w flex-t p-t-14">
-							  <div class="block2-txt-child1 flex-col-l ">
-									<a href="#" class="stext-104 cl4 hov-cl1 trans-04 js-name-b2 js-show-modal1 p-b-6">
-										 Esposas Jovenes 
-									</a>
-			  
-									<span class="stext-105 cl3">
-										 $ 15.00
-									</span>
-							  </div>
-			  
-							  <div class="block2-txt-child2 flex-r p-t-3">
-									<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2">
-										 <img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="ICON">
-										 <img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="ICON">
-									</a>
-							  </div>
-						 </div>
-					</div>
-			  </div>
-			  
-				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item youth">
-					<!-- Block -->
-					<div class="block2">
-						 <div class="block2-pic hov-img0">
-							  <img src="images/product-06.jpg" alt="IMG-PRODUCT">
-			  
-							  <a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
-									Ver
-							  </a>
-						 </div>
-			  
-						 <div class="block2-txt flex-w flex-t p-t-14">
-							  <div class="block2-txt-child1 flex-col-l ">
-									<a href="#" class="stext-104 cl4 hov-cl1 trans-04 js-name-b2 js-show-modal1 p-b-6">
-										 Soltero por ahora
-									</a>
-			  
-									<span class="stext-105 cl3">
-										 $ 7.00
-									</span>
-							  </div>
-			  
-							  <div class="block2-txt-child2 flex-r p-t-3">
-									<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2">
-										 <img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="ICON">
-										 <img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="ICON">
-									</a>
-							  </div>
-						 </div>
-					</div>
-			  </div>
-			  
-				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item youth">
-					<!-- Block -->
-					<div class="block2">
-						 <div class="block2-pic hov-img0">
-							  <img src="images/product-14.jpg" alt="IMG-PRODUCT">
-			  
-							  <a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
-									Ver
-							  </a>
-						 </div>
-			  
-						 <div class="block2-txt flex-w flex-t p-t-14">
-							  <div class="block2-txt-child1 flex-col-l ">
-									<a href="#" class="stext-104 cl4 hov-cl1 trans-04 js-name-b2 js-show-modal1 p-b-6">
-										 Conversaciones con Dios para jóvenes 
-									</a>
-			  
-									<span class="stext-105 cl3">
-										 $ 10.00
-									</span>
-							  </div>
-			  
-							  <div class="block2-txt-child2 flex-r p-t-3">
-									<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2">
-										 <img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="ICON">
-										 <img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="ICON">
-									</a>
-							  </div>
-						 </div>
-					</div>
-			  </div>
+						<div class="block2-pic hov-img0">
+							<img src="images/product-06.jpg" alt="Portada de Soltero por ahora">
 
-				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item youth">
-					<!-- Block -->
-					<div class="block2">
-						 <div class="block2-pic hov-img0">
-							  <img src="images/product-18.jpg" alt="IMG-PRODUCT">
-			  
-							  <a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
-									Ver
-							  </a>
-						 </div>
-			  
-						 <div class="block2-txt flex-w flex-t p-t-14">
-							  <div class="block2-txt-child1 flex-col-l ">
-									<a href="#" class="stext-104 cl4 hov-cl1 trans-04 js-name-b2 js-show-modal1 p-b-6">
-										 En la oscuridad resplandecerás 
-									</a>
-			  
-									<span class="stext-105 cl3">
-										 $ 13.45
-									</span>
-							  </div>
-			  
-							  <div class="block2-txt-child2 flex-r p-t-3">
-									<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2">
-										 <img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="ICON">
-										 <img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="ICON">
-									</a>
-							  </div>
-						 </div>
-					</div>
-			  </div>
+							<a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
+								Ver
+							</a>
+						</div>
 
+						<div class="block2-txt flex-w flex-t p-t-14">
+							<div class="block2-txt-child1 flex-col-l ">
+								<a href="#" class="stext-104 cl4 hov-cl1 trans-04 js-name-b2 js-show-modal1 p-b-6">
+									Soltero por ahora
+								</a>
 
-				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item youth">
-					<!-- Block -->
-					<div class="block2">
-						 <div class="block2-pic hov-img0">
-							  <img src="images/product-19.jpg" alt="IMG-PRODUCT">
-			  
-							  <a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
-									Ver
-							  </a>
-						 </div>
-			  
-						 <div class="block2-txt flex-w flex-t p-t-14">
-							  <div class="block2-txt-child1 flex-col-l ">
-									<a href="#" class="stext-104 cl4 hov-cl1 trans-04 js-name-b2 js-show-modal1 p-b-6">
-										 Con los ojos del espiritu
-									</a>
-			  
-									<span class="stext-105 cl3">
-										 $  12.99
-									</span>
-							  </div>
-			  
-							  <div class="block2-txt-child2 flex-r p-t-3">
-									<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2">
-										 <img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="ICON">
-										 <img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="ICON">
-									</a>
-							  </div>
-						 </div>
-					</div>
-			  </div>
-				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item youth">
-					<!-- Block -->
-					<div class="block2">
-						 <div class="block2-pic hov-img0">
-							  <img src="images/product-20.jpg" alt="IMG-PRODUCT">
-			  
-							  <a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
-									Ver
-							  </a>
-						 </div>
-			  
-						 <div class="block2-txt flex-w flex-t p-t-14">
-							  <div class="block2-txt-child1 flex-col-l ">
-									<a href="#" class="stext-104 cl4 hov-cl1 trans-04 js-name-b2 js-show-modal1 p-b-6">
-										 Te desafío 
-									</a>
-			  
-									<span class="stext-105 cl3">
-										 $ 25.86
-									</span>
-							  </div>
-			  
-							  <div class="block2-txt-child2 flex-r p-t-3">
-									<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2">
-										 <img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="ICON">
-										 <img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="ICON">
-									</a>
-							  </div>
-						 </div>
-					</div>
-			  </div>
+								<span class="stext-105 cl3">
+									$ 7.00
+								</span>
+							</div>
 
-
-				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item youth">
-					<!-- Block -->
-					<div class="block2">
-						 <div class="block2-pic hov-img0">
-							  <img src="images/product-21.jpg" alt="IMG-PRODUCT">
-			  
-							  <a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
-									Ver
-							  </a>
-						 </div>
-			  
-						 <div class="block2-txt flex-w flex-t p-t-14">
-							  <div class="block2-txt-child1 flex-col-l ">
-									<a href="#" class="stext-104 cl4 hov-cl1 trans-04 js-name-b2 js-show-modal1 p-b-6">
-										 El nos entiende 
-									</a>
-			  
-									<span class="stext-105 cl3">
-										 $ 22.60
-									</span>
-							  </div>
-			  
-							  <div class="block2-txt-child2 flex-r p-t-3">
-									<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2">
-										 <img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="ICON">
-										 <img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="ICON">
-									</a>
-							  </div>
-						 </div>
-					</div>
-			  </div>
-			  
-			  <div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item kids">
-					<!-- Block -->
-					<div class="block2">
-						 <div class="block2-pic hov-img0">
-							  <img src="images/product-09.jpg" alt="IMG-PRODUCT">
-			  
-							  <a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
-									Ver
-							  </a>
-						 </div>
-			  
-						 <div class="block2-txt flex-w flex-t p-t-14">
-							  <div class="block2-txt-child1 flex-col-l ">
-									<a href="#" class="stext-104 cl4 hov-cl1 trans-04 js-name-b2 js-show-modal1 p-b-6">
-										 El progreso del peregrino
-									</a>
-			  
-									<span class="stext-105 cl3">
-										 $ 7.99
-									</span>
-							  </div>
-			  
-							  <div class="block2-txt-child2 flex-r p-t-3">
-									<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2">
-										 <img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="ICON">
-										 <img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="ICON">
-									</a>
-							  </div>
-						 </div>
+							<div class="block2-txt-child2 flex-r p-t-3">
+								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2" aria-label="Agregar a favoritos">
+									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="">
+									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="">
+								</a>
+							</div>
+						</div>
 					</div>
 				</div>
 
-			  <div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item kids">
-					<!-- Block -->
+				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item jovenes" data-autor="Neale Donald Walsch" data-descripcion="Con prólogo de Alanis Morissette.">
 					<div class="block2">
-						 <div class="block2-pic hov-img0">
-							  <img src="images/product-17.jpg" alt="IMG-PRODUCT">
-			  
-							  <a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
-									Ver
-							  </a>
-						 </div>
-			  
-						 <div class="block2-txt flex-w flex-t p-t-14">
-							  <div class="block2-txt-child1 flex-col-l ">
-									<a href="#" class="stext-104 cl4 hov-cl1 trans-04 js-name-b2 js-show-modal1 p-b-6">
-										 Puedes contar con Dios 
-									</a>
-			  
-									<span class="stext-105 cl3">
-										 $ 16.25
-									</span>
-							  </div>
-			  
-							  <div class="block2-txt-child2 flex-r p-t-3">
-									<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2">
-										 <img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="ICON">
-										 <img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="ICON">
-									</a>
-							  </div>
-						 </div>
+						<div class="block2-pic hov-img0">
+							<img src="images/product-14.jpg" alt="Portada de Conversaciones con Dios para jóvenes">
+
+							<a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
+								Ver
+							</a>
+						</div>
+
+						<div class="block2-txt flex-w flex-t p-t-14">
+							<div class="block2-txt-child1 flex-col-l ">
+								<a href="#" class="stext-104 cl4 hov-cl1 trans-04 js-name-b2 js-show-modal1 p-b-6">
+									Conversaciones con Dios para jóvenes
+								</a>
+
+								<span class="stext-105 cl3">
+									$ 10.00
+								</span>
+							</div>
+
+							<div class="block2-txt-child2 flex-r p-t-3">
+								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2" aria-label="Agregar a favoritos">
+									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="">
+									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="">
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item vida-cristiana" data-autor="Christy Muller" data-descripcion="Devocional para momentos de dolor.">
+					<div class="block2">
+						<div class="block2-pic hov-img0">
+							<img src="images/product-18.jpg" alt="Portada de En la oscuridad ¡resplandecerás!">
+
+							<a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
+								Ver
+							</a>
+						</div>
+
+						<div class="block2-txt flex-w flex-t p-t-14">
+							<div class="block2-txt-child1 flex-col-l ">
+								<a href="#" class="stext-104 cl4 hov-cl1 trans-04 js-name-b2 js-show-modal1 p-b-6">
+									En la oscuridad ¡resplandecerás!
+								</a>
+
+								<span class="stext-105 cl3">
+									$ 13.45
+								</span>
+							</div>
+
+							<div class="block2-txt-child2 flex-r p-t-3">
+								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2" aria-label="Agregar a favoritos">
+									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="">
+									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="">
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item vida-cristiana" data-autor="Abel Ballistreri" data-descripcion="Cómo ver como Dios ve.">
+					<div class="block2">
+						<div class="block2-pic hov-img0">
+							<img src="images/product-19.jpg" alt="Portada de Con los ojos del espíritu">
+
+							<a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
+								Ver
+							</a>
+						</div>
+
+						<div class="block2-txt flex-w flex-t p-t-14">
+							<div class="block2-txt-child1 flex-col-l ">
+								<a href="#" class="stext-104 cl4 hov-cl1 trans-04 js-name-b2 js-show-modal1 p-b-6">
+									Con los ojos del espíritu
+								</a>
+
+								<span class="stext-105 cl3">
+									$ 12.99
+								</span>
+							</div>
+
+							<div class="block2-txt-child2 flex-r p-t-3">
+								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2" aria-label="Agregar a favoritos">
+									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="">
+									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="">
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item jovenes" data-autor="Lariza P. Mirabal" data-descripcion="30 retos para adolescentes y jóvenes cristianos: devocional con actividades.">
+					<div class="block2">
+						<div class="block2-pic hov-img0">
+							<img src="images/product-20.jpg" alt="Portada de Te desafío">
+
+							<a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
+								Ver
+							</a>
+						</div>
+
+						<div class="block2-txt flex-w flex-t p-t-14">
+							<div class="block2-txt-child1 flex-col-l ">
+								<a href="#" class="stext-104 cl4 hov-cl1 trans-04 js-name-b2 js-show-modal1 p-b-6">
+									Te desafío
+								</a>
+
+								<span class="stext-105 cl3">
+									$ 25.86
+								</span>
+							</div>
+
+							<div class="block2-txt-child2 flex-r p-t-3">
+								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2" aria-label="Agregar a favoritos">
+									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="">
+									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="">
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item vida-cristiana" data-autor="Max Lucado" data-descripcion="El desconcertante amor, perdón y relevancia del Jesús de la Biblia.">
+					<div class="block2">
+						<div class="block2-pic hov-img0">
+							<img src="images/product-21.jpg" alt="Portada de Él nos entiende">
+
+							<a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
+								Ver
+							</a>
+						</div>
+
+						<div class="block2-txt flex-w flex-t p-t-14">
+							<div class="block2-txt-child1 flex-col-l ">
+								<a href="#" class="stext-104 cl4 hov-cl1 trans-04 js-name-b2 js-show-modal1 p-b-6">
+									Él nos entiende
+								</a>
+
+								<span class="stext-105 cl3">
+									$ 22.60
+								</span>
+							</div>
+
+							<div class="block2-txt-child2 flex-r p-t-3">
+								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2" aria-label="Agregar a favoritos">
+									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="">
+									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="">
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item ninos" data-autor="Giancarlo Montemayor, con ilustraciones de Aixa de López" data-descripcion="El clásico, contado e ilustrado para niños.">
+					<div class="block2">
+						<div class="block2-pic hov-img0">
+							<img src="images/product-09.jpg" alt="Portada de El progreso del peregrino">
+
+							<a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
+								Ver
+							</a>
+						</div>
+
+						<div class="block2-txt flex-w flex-t p-t-14">
+							<div class="block2-txt-child1 flex-col-l ">
+								<a href="#" class="stext-104 cl4 hov-cl1 trans-04 js-name-b2 js-show-modal1 p-b-6">
+									El progreso del peregrino
+								</a>
+
+								<span class="stext-105 cl3">
+									$ 7.99
+								</span>
+							</div>
+
+							<div class="block2-txt-child2 flex-r p-t-3">
+								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2" aria-label="Agregar a favoritos">
+									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="">
+									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="">
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="col-sm-6 col-md-4 col-lg-3 p-b-35 isotope-item ninos" data-autor="Max Lucado" data-descripcion="100 devocionales para niños.">
+					<div class="block2">
+						<div class="block2-pic hov-img0">
+							<img src="images/product-17.jpg" alt="Portada de Puedes contar con Dios">
+
+							<a href="#" class="block2-btn flex-c-m stext-103 cl2 size-102 bg0 bor2 hov-btn1 p-lr-15 trans-04 js-show-modal1">
+								Ver
+							</a>
+						</div>
+
+						<div class="block2-txt flex-w flex-t p-t-14">
+							<div class="block2-txt-child1 flex-col-l ">
+								<a href="#" class="stext-104 cl4 hov-cl1 trans-04 js-name-b2 js-show-modal1 p-b-6">
+									Puedes contar con Dios
+								</a>
+
+								<span class="stext-105 cl3">
+									$ 16.25
+								</span>
+							</div>
+
+							<div class="block2-txt-child2 flex-r p-t-3">
+								<a href="#" class="btn-addwish-b2 dis-block pos-relative js-addwish-b2" aria-label="Agregar a favoritos">
+									<img class="icon-heart1 dis-block trans-04" src="images/icons/icon-heart-01.png" alt="">
+									<img class="icon-heart2 dis-block trans-04 ab-t-l" src="images/icons/icon-heart-02.png" alt="">
+								</a>
+							</div>
+						</div>
 					</div>
 				</div>
 			</div>
 
-			<!-- more -->
-			<div class="flex-c-m flex-w w-full p-t-45">
-				<a href="#" class="flex-c-m stext-101 cl5 size-103 bg2 bor1 hov-btn1 p-lr-15 trans-04">
-					Ver Más
-				</a>
+			<div class="txt-center p-t-20 p-b-20 js-sin-resultados" hidden>
+				<p class="stext-113 cl6 p-b-20">No hay libros que coincidan con la búsqueda o los filtros.</p>
+				<button type="button" class="flex-c-m stext-101 cl5 size-103 bg2 bor1 hov-btn1 p-lr-15 trans-04 m-lr-auto js-quitar-filtros">
+					Ver todos los libros
+				</button>
 			</div>
 		</div>
 	</section>
@@ -1280,26 +1110,32 @@
 
 					<ul>
 						<li class="p-b-10">
-							<a href="#" class="stext-107 cl7 hov-cl1 trans-04">
-								Hombres 
+							<a href="product.html#mujeres" class="stext-107 cl7 hov-cl1 trans-04">
+								Mujeres
 							</a>
 						</li>
 
 						<li class="p-b-10">
-							<a href="#" class="stext-107 cl7 hov-cl1 trans-04">
-								Mujeres 
+							<a href="product.html#hombres" class="stext-107 cl7 hov-cl1 trans-04">
+								Hombres
 							</a>
 						</li>
 
 						<li class="p-b-10">
-							<a href="#" class="stext-107 cl7 hov-cl1 trans-04">
+							<a href="product.html#jovenes" class="stext-107 cl7 hov-cl1 trans-04">
+								Jóvenes
+							</a>
+						</li>
+
+						<li class="p-b-10">
+							<a href="product.html#ninos" class="stext-107 cl7 hov-cl1 trans-04">
 								Niños
 							</a>
 						</li>
 
 						<li class="p-b-10">
-							<a href="#" class="stext-107 cl7 hov-cl1 trans-04">
-								Más
+							<a href="product.html#vida-cristiana" class="stext-107 cl7 hov-cl1 trans-04">
+								Vida cristiana
 							</a>
 						</li>
 					</ul>
@@ -1307,7 +1143,7 @@
 
 				<div class="col-sm-6 col-lg-3 p-b-50">
 					<h4 class="stext-301 cl0 p-b-30">
-						Help
+						Ayuda
 					</h4>
 
 					<ul>
@@ -1338,7 +1174,7 @@
 					</h4>
 
 					<p class="stext-107 cl7 size-201">
-						Alguna pregunta? Háznosla saber en la tienda situada en C/ Independencia 365, Santa Cruz de la Sierra, contactate al (+591) 63 389 950
+						¿Alguna pregunta? Háznosla saber en la tienda situada en C/ Independencia 365, Santa Cruz de la Sierra, o llamanos al (+591) 63 389 950
 					</p>
 					<div class="p-t-27">
 						<a href="#" class="fs-18 cl7 hov-cl1 trans-04 m-r-16">
@@ -1392,7 +1228,7 @@
 				</div>
 
 				<p class="stext-107 cl6 txt-center">	
-					&copy;<script>document.write(new Date().getFullYear());</script> Liber Inc. All rights reserved | </i> by <a href="https://rodx99.github.io/Rodx/" target="_blank" rel="noopener noreferrer">Rodx - Dev</a>
+					&copy;<script>document.write(new Date().getFullYear());</script> Librería Plenitud de Cristo. Todos los derechos reservados | Frontend por <a href="https://rodx99.github.io/Rodx/" target="_blank" rel="noopener noreferrer">Rodx - Dev</a>
 				</p>
 			</div>
 		</div>
@@ -1419,58 +1255,26 @@
 				<div class="row">
 					<div class="col-md-6 col-lg-7 p-b-30">
 						<div class="p-l-25 p-r-30 p-lr-0-lg">
-							<div class="wrap-slick3 flex-sb flex-w">
-								<div class="wrap-slick3-dots"></div>
-								<div class="wrap-slick3-arrows flex-sb-m flex-w"></div>
-
-								<div class="slick3 gallery-lb">
-									<div class="item-slick3" data-thumb="images/product-detail-01.jpg">
-										<div class="wrap-pic-w pos-relative">
-											<img src="images/product-detail-01.jpg" alt="IMG-PRODUCT">
-
-											<a class="flex-c-m size-108 how-pos1 bor0 fs-16 cl10 bg0 hov-btn3 trans-04" href="images/product-detail-01.jpg">
-												<i class="fa fa-expand"></i>
-											</a>
-										</div>
-									</div>
-
-									<div class="item-slick3" data-thumb="images/product-detail-02.jpg">
-										<div class="wrap-pic-w pos-relative">
-											<img src="images/product-detail-02.jpg" alt="IMG-PRODUCT">
-
-											<a class="flex-c-m size-108 how-pos1 bor0 fs-16 cl10 bg0 hov-btn3 trans-04" href="images/product-detail-02.jpg">
-												<i class="fa fa-expand"></i>
-											</a>
-										</div>
-									</div>
-
-									<div class="item-slick3" data-thumb="images/product-detail-03.jpg">
-										<div class="wrap-pic-w pos-relative">
-											<img src="images/product-detail-03.jpg" alt="IMG-PRODUCT">
-
-											<a class="flex-c-m size-108 how-pos1 bor0 fs-16 cl10 bg0 hov-btn3 trans-04" href="images/product-detail-03.jpg">
-												<i class="fa fa-expand"></i>
-											</a>
-										</div>
-									</div>
-								</div>
-							</div>
+							<img class="portada-detalle js-portada-detalle" src="images/product-17.jpg" alt="Portada de Puedes contar con Dios">
 						</div>
 					</div>
 					
 					<div class="col-md-6 col-lg-5 p-b-30">
 						<div class="p-r-50 p-t-5 p-lr-0-lg">
 							<h4 class="mtext-105 cl2 js-name-detail p-b-14">
-								Puedes Contar Con Dios
+								Puedes contar con Dios
 							</h4>
 
 							<span class="mtext-106 cl2">
 								$ 16.25
 							</span>
 
-							<p class="stext-102 cl3 p-t-23">
-								"Puedes contar con Dios" de Max Lucado explora cómo Dios siempre está con nosotros, incluso en los momentos difíciles. 
-								A través de historias accesibles, el autor muestra que podemos hablar con Dios y confiar en Su amor y cuidado, sin importar las circunstancias de la vida. Es un libro que ofrece esperanza y aliento para quienes buscan fortalecer su fe.
+							<p class="stext-102 cl3 p-t-23 js-descripcion-detalle">
+								100 devocionales para niños.
+							</p>
+
+							<p class="stext-102 cl6 p-t-10 js-autor-detalle">
+								Por Max Lucado
 							</p>
 							<!--  -->
 							<div class="p-t-33">
@@ -1482,7 +1286,7 @@
 									<div class="size-204 respon6-next">
 										<div class="rs1-select2 bor8 bg0">
 											<select class="js-select2" name="time">
-												<option>Selecione un Opción</option>
+												<option>Seleccione una opción</option>
 												<option>Tapa Dura</option>
 												<option>Tapa Blanda</option>
 												<option>Ebook</option>
@@ -1500,7 +1304,7 @@
 									<div class="size-204 respon6-next">
 										<div class="rs1-select2 bor8 bg0">
 											<select class="js-select2" name="time">
-												<option>Selecione una Opción</option>
+												<option>Seleccione una opción</option>
 												<option>A5</option>
 												<option>B5</option>
 											</select>
@@ -1533,7 +1337,7 @@
 							<!--  -->
 							<div class="flex-w flex-m p-l-100 p-t-40 respon7">
 								<div class="flex-m bor9 p-r-10 m-r-11">
-									<a href="#" class="fs-14 cl3 hov-cl1 trans-04 lh-10 p-lr-5 p-tb-2 js-addwish-detail tooltip100" data-tooltip="Add to Wishlist">
+									<a href="#" class="fs-14 cl3 hov-cl1 trans-04 lh-10 p-lr-5 p-tb-2 js-addwish-detail tooltip100" data-tooltip="Agregar a favoritos">
 										<i class="zmdi zmdi-favorite"></i>
 									</a>
 								</div>
@@ -1604,40 +1408,27 @@
 <!--===============================================================================================-->
 	<script src="vendor/sweetalert/sweetalert.min.js"></script>
 	<script>
+		// Favoritos y carrito de la vista rápida: el nombre se lee al tocar,
+		// porque la vista rápida muestra el libro que se eligió.
 		$('.js-addwish-b2').on('click', function(e){
 			e.preventDefault();
+			if ($(this).hasClass('js-addedwish-b2')) return;
+
+			var nameProduct = $(this).closest('.block2').find('.js-name-b2').text().trim();
+			swal(nameProduct, "Se agregó a tus favoritos.", "success");
+			$(this).addClass('js-addedwish-b2');
 		});
 
-		$('.js-addwish-b2').each(function(){
-			var nameProduct = $(this).parent().parent().find('.js-name-b2').html();
-			$(this).on('click', function(){
-				swal(nameProduct, "is added to wishlist !", "success");
-
-				$(this).addClass('js-addedwish-b2');
-				$(this).off('click');
-			});
+		$('.js-addwish-detail').on('click', function(e){
+			e.preventDefault();
+			var nameProduct = $('.js-modal1 .js-name-detail').text().trim();
+			swal(nameProduct, "Se agregó a tus favoritos.", "success");
 		});
 
-		$('.js-addwish-detail').each(function(){
-			var nameProduct = $(this).parent().parent().parent().find('.js-name-detail').html();
-
-			$(this).on('click', function(){
-				swal(nameProduct, "is added to wishlist !", "success");
-
-				$(this).addClass('js-addedwish-detail');
-				$(this).off('click');
-			});
+		$('.js-addcart-detail').on('click', function(){
+			var nameProduct = $('.js-modal1 .js-name-detail').text().trim();
+			swal(nameProduct, "Se agregó al carrito.", "success");
 		});
-
-		/*---------------------------------------------*/
-
-		$('.js-addcart-detail').each(function(){
-			var nameProduct = $(this).parent().parent().parent().parent().find('.js-name-detail').html();
-			$(this).on('click', function(){
-				swal(nameProduct, "is added to cart !", "success");
-			});
-		});
-	
 	</script>
 <!--===============================================================================================-->
 	<script src="vendor/perfect-scrollbar/perfect-scrollbar.min.js"></script>
@@ -1658,6 +1449,7 @@
 	</script>
 <!--===============================================================================================-->
 	<script src="js/main.js"></script>
+	<script src="js/catalogo.js"></script>
 
 </body>
 </html>

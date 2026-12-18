@@ -3286,3 +3286,14 @@ input.num-product::-webkit-inner-spin-button {
     padding-top: 40px;
   }
 }
+
+
+/*//////////////////////////////////////////////////////////////////
+[ Vista rápida: una sola portada, la del libro elegido ]*/
+.portada-detalle {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  margin: 0 auto;
+}
